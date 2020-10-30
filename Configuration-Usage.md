@@ -3,7 +3,7 @@
 <details>
  <summary> Navigation</summary>
 
-**|** [`Groups`](#groups)
+**|** [`Groups`](#groups) <br>
 **|** [`Broadcasts`](#broadcasts)
 </details>
 
