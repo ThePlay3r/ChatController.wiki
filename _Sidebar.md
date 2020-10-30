@@ -15,6 +15,7 @@
 ### 🎮 Commands & Permissions
 [**Overview**](https://github.com/ThePlay3r/ChatController/wiki/Commands-And-Permissions#overview) <br>
 [**Player Commands**](https://github.com/ThePlay3r/ChatController/wiki/Commands-And-Permissions#player-commands) <br>
+[**Admin Commands**](https://github.com/ThePlay3r/ChatController/wiki/Commands-And-Permissions#admin-commands)
 
 ### 📁 Configuration
 [**Default Configuration**](https://github.com/ThePlay3r/ChatController/blob/master/src/main/resources/config.yml) <br>
