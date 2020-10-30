@@ -28,6 +28,7 @@ Feel free to create a new [`issue`](https://github.com/ThePlay3r/ChatController/
 
 **|** [`Overview`](https://github.com/ThePlay3r/ChatController/wiki/Commands-And-Permissions#overview) <br>
 **|** [`Player Commands`](https://github.com/ThePlay3r/ChatController/wiki/Commands-And-Permissions#player-commands) <br>
+**|** [`Admin Commands`](https://github.com/ThePlay3r/ChatController/wiki/Commands-And-Permissions#admin-commands)
 </details>
 
 <details>
