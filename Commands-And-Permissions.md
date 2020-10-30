@@ -106,3 +106,28 @@ Enables/Disables spying on player's commands.
 ----
 #### `/achat [message]`
 **Permission**: <br>
+chatcontroller.adminchat.use <br>
+chatcontroller.adminchat.see *(To actually see the chat)*
+
+**Description**: <br>
+Sends message to admin chat.
+
+**Arguments**: <br>
+`[message]` - Message, that will be sent to admin chat.
+
+**Example**: <br>
+`/achat Hi guys!`
+
+----
+#### `/bc [message]`
+**Permission**: <br>
+chatcontroller.bc.use
+
+**Description**: <br>
+Broadcasts message to players.
+
+**Arguments**: <br>
+`[message]` - Message, that will be broadcasted.
+
+**Example**: <br>
+`/bc Good morning!`
