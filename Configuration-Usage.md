@@ -4,6 +4,7 @@
  <summary> Navigation</summary>
 
 **|** [`Groups`](#groups) <br>
+**|** [`Player`](#player) <br>
 **|** [`Broadcasts`](#broadcasts)
 </details>
 
@@ -17,6 +18,26 @@ groups:
  # PlaceholderAPI: https://www.spigotmc.org/resources/placeholderapi.6245/
  default: "<hover:show_text:'Click to send private message.'><click:suggest_command:'/msg %player_name% '>%vault_prefix% §f%player_name% %vault_suffix%</click></hover> §8> §7%message"
  # In this example, when player hovers over the message, text to click will show up, on click he will be suggested with /msg <message sender> command.
+```
+----
+### Player
+```yaml
+# Sine version 1.1, you can use the "player" configuration.
+# Supports Minimessage and PlaceholderAPI, same as groups configuration.
+
+player: "%player_name%"
+# Everything inside this String value will be added to groups setup, with {player} placeholder.
+# This means, if we used this example, at the place of {player}, in any group configuration, the sender's name will show up.
+
+# Another example of usage:
+player: "
+<hover:show_text:'Click to send private message.'>
+<click:suggest_command:'/msg %player_name%'>
+§f%player_name%
+</click></hover>"
+# This will replace {player} with player's clickable name, where clicking will result into
+# sending a private message to player.
+# Also hovering over the player's name will show the message 'Click to send private message.'.
 ```
 
 ----
